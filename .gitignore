@@ -1,0 +1,15 @@
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Generated SDK config (regenerated from sdkconfig.defaults on build)
+sdkconfig
+sdkconfig.old
+sdkconfig.esp32dev
+
+# Editor / OS cruft
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
